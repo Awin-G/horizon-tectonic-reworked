@@ -1,0 +1,36 @@
+# Tectonic Reworked: a Tectonic 3.0.32 worldgen port for Horizon 26.3.
+#
+# Tectonic's terrain is vanilla density functions, noise router entries and
+# material rules, so this native mod registers Tectonic's worldgen as bundled
+# server data packs:
+# - assets/tectonic_reworked/datapacks/tectonic: Tectonic's base worldgen (works alone);
+# - assets/tectonic_reworked/datapacks/terratonic: the Terratonic compatibility overlay,
+#   registered only while a mod with id "terralith" is enabled;
+# - tectonic:config_constant is a native DensityFunctionType, with defaults from
+#   Tectonic 3.0.32 and TECTONIC_<KEY> environment overrides.
+#
+# Terralith itself is NOT bundled: its Stardust Labs License forbids
+# redistributing Terralith or modified versions. See NOTICE.md and extras/.
+id = "tectonic_reworked"
+name = "Tectonic Reworked"
+version = "0.1.0"
+description = "Tectonic 3.0.32 worldgen for Horizon 26.3: continents, deep oceans, mountains, caves and underground rivers, plus a Terratonic layer when Terralith is installed."
+authors = ["Apollo", "Awin-G"]
+license = "MIT"
+license_url = "https://github.com/Apollounknowndev/tectonic"
+homepage = "https://modrinth.com/mod/tectonic"
+credits = "Original Tectonic by Apollo and contributors (MIT). Terratonic compatibility overlay derived from Tectonic 3.0.32. Horizon worldgen port by Awin-G."
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+# The bundled packs live under assets/tectonic_reworked/ (the pack location
+# namespace must be this mod's id); the converted data and the ported
+# tectonic:config_constant density type use Tectonic's own namespace.
+namespaces = ["tectonic"]
+
+ported_from = { id = "tectonic", version = "3.0.32", license = "MIT", url = "https://modrinth.com/mod/tectonic" }
+
+[native]
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

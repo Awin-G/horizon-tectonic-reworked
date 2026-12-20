@@ -1,0 +1,1 @@
+{"type":"minecraft:spline","spline":{"coordinate":{"type":"minecraft:add","left":"minecraft:y","right":{"type":"minecraft:negate","input":{"type":"tectonic:config_constant","key":"max_y"}}},"points":[{"location":-30,"derivative":0,"value":1},{"location":-10,"derivative":0,"value":0}]}}

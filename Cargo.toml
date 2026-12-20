@@ -1,0 +1,13 @@
+[package]
+name = "mod-tectonic-reworked"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Tectonic 3.0.32 worldgen for Horizon 26.3: continents, deep oceans, mountains, caves and underground rivers, plus a Terratonic layer when Terralith is installed."
+repository = "https://github.com/Awin-G/horizon-tectonic-reworked"
+publish = false
+
+[dependencies]
+# The pinned SDK is fetched into .horizon/sdk/ by any `cargo horizon-mod`
+# command; the launcher compiles the same source against its own signed SDK.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

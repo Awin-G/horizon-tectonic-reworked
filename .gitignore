@@ -1,0 +1,17 @@
+# Upstream jars fetched by tools/fetch-upstream.sh (never committed: the
+# Terralith jar is not redistributable). Generated Tectonic packs ARE committed
+# under assets/tectonic/datapacks/ so GitHub source archives are self-contained.
+/downloads/
+# Horizon checkout used for local builds (clone separately or set HORIZON_ROOT)
+/Horizon/
+# Generated Terralith data, extracted upstream licence/language files and
+# build outputs. Terralith is local-only and must not be published.
+/extras/terralith/assets/
+/extras/terralith/licenses/
+/licenses/
+/target/
+/.horizon/
+**/target/
+**/.horizon/
+.DS_Store
+*.swp

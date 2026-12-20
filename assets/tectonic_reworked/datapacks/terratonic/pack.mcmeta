@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Terratonic 3.0.31 (Horizon replica Terralith compatibility overlay)",
+    "min_format": 121,
+    "max_format": 121
+  }
+}

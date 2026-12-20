@@ -1,0 +1,32 @@
+name = "Tectonic Reworked"
+summary = "Tectonic 3.0.32 terrain for Horizon 26.3: continents, deep oceans, mountains, caves and underground rivers, plus a Terratonic layer when Terralith is installed."
+description = """
+Tectonic Reworked brings **Tectonic 3.0.32** world generation to [Horizon](https://github.com/horizon-rust/horizon) 26.3. It registers Tectonic's terrain as bundled server data packs, so continents, islands, deep oceans, rolling hills, mountain ranges, cheese and spaghetti caves and underground rivers replace the vanilla Overworld generator.
+
+## What it does
+
+- **Base pack** (`assets/tectonic_reworked/datapacks/tectonic`): Tectonic's density functions, noise router, noise settings, material rules and world presets, converted for Horizon's pack format. It works on its own.
+- **Terratonic overlay** (`assets/tectonic_reworked/datapacks/terratonic`): registered only while a mod with id `terralith` is enabled, so Tectonic can coexist with a locally installed Terralith. No Terralith data is bundled.
+- **Native config node**: `tectonic:config_constant` is a native `DensityFunctionType` with Tectonic 3.0.32 defaults. Override values at launch with `TECTONIC_<KEY>` environment variables (for example `TECTONIC_VERTICAL_SCALE=1.5`). `min_y` and `max_y` stay fixed because the build-time clamp bounds use them.
+
+No Minecraft/Mojang data is redistributed: Tectonic's noise-settings override (which repeats vanilla's spawn_target/noise_router/material_rule/debug tables), the five material-rule files it copies from vanilla, the aquifer functions only that override references, and two unread tag files are omitted. Horizon's own noise settings reference the same density-function ids, so the Tectonic terrain overrides still apply; Tectonic's custom aquifer functions and debug labels are not applied (vanilla aquifers are used).
+
+## Compatibility and limits
+
+- Built for Horizon's Minecraft 26.3 native API 0.2 (pinned to Horizon `c666da0` and Mixins `e59da909`).
+- Horizon has no data-pack support for Lithostitched placement conditions, so three decorative underground-river placed features (lanterns, lichen, ice) are omitted; the terrain carving and density changes remain. `lithostitched:slope` is approximated with `minecraft:steep`.
+- There is no in-game config screen; use the `TECTONIC_<KEY>` environment overrides.
+- Tectonic's three beta 3.1.0 breaks Terralith, so this port follows the latest stable 3.0.32 data.
+- Terralith itself is licensed under the Stardust Labs License, which forbids redistribution; it is not part of this package.
+
+## Install
+
+1. Add this repository in the Horizon launcher (Mods → Add from GitHub): `https://github.com/Awin-G/horizon-tectonic-reworked`, or use the release `.hmod` with native-build.
+2. Horizon compiles the native source against its exact signed SDK; approve native code when asked.
+
+## Licence and credits
+
+Original Tectonic by Apollo and contributors, MIT. Terratonic overlay derived from Tectonic 3.0.32. Horizon port, conversion tooling and native code by Awin-G, MIT. See `LICENSE`, `LICENSE-TECTONIC` and `NOTICE.md`.
+"""
+authors = ["Apollo", "Awin-G"]
+license = "MIT"
