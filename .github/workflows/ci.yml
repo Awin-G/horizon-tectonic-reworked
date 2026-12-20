@@ -15,6 +15,9 @@ jobs:
         uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt, clippy
+          # `cargo horizon-mod check` (without a package) also checks the
+          # project's wasm32 side, so the target must be installed.
+          targets: wasm32-unknown-unknown
 
       - name: Install cargo-horizon-mod for the pinned Horizon commit
         run: |
