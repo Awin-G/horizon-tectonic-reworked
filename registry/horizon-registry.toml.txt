@@ -5,7 +5,7 @@ Tectonic Reworked brings **Tectonic 3.0.32** world generation to [Horizon](https
 
 ## What it does
 
-- **Base pack** (`assets/tectonic_reworked/datapacks/tectonic`): Tectonic's density functions, noise router, noise settings, material rules and world presets, converted for Horizon's pack format. It works on its own.
+- **Base pack** (`assets/tectonic_reworked/datapacks/tectonic`): Tectonic's density functions, noises, splines and terrain-shaping formulas, converted for Horizon's pack format. It works on its own.
 - **Terratonic overlay** (`assets/tectonic_reworked/datapacks/terratonic`): registered only while a mod with id `terralith` is enabled, so Tectonic can coexist with a locally installed Terralith. No Terralith data is bundled.
 - **Native config node**: `tectonic:config_constant` is a native `DensityFunctionType` with Tectonic 3.0.32 defaults. Override values at launch with `TECTONIC_<KEY>` environment variables (for example `TECTONIC_VERTICAL_SCALE=1.5`). `min_y` and `max_y` stay fixed because the build-time clamp bounds use them.
 
